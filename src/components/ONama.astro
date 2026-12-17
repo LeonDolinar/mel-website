@@ -1,0 +1,52 @@
+---
+import { Picture } from 'astro:assets';
+import Background from './Background.astro';
+import background from '../assets/background-1.jpg';
+import slika1 from '../assets/slika1.jpg';
+import slika2 from '../assets/slika2.jpg';
+
+const video = 'CT9sd-MORvg';
+---
+
+<section class="hero on-photo" id="home-page">
+  <Background src={background} eager />
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <h2>O nama</h2>
+      <p>
+          Tvrtka MEL d.o.o. osnovana je 2005. godine. Osnovna djelatnost tvrtke je industrijska elektronika s naglaskom na automatizaciju.
+          Rješenja koja u tom smislu izvodimo, temelje se na primjeni industrijskih kontrolera i PLC tehnologije. Prema potrebi možemo
+          ponuditi razvoj i izradu namjenskih elektroničkih sklopova kada je to cjenovno i tehnološki opravdano. U realizaciji projekata
+          nastojimo postići optimalan odnos između zahtjevnosti aplikacije i primijenjenih rješenja. Drugim riječima,
+          ovisno o zahtjevnosti aplikacije i željama naručitelja, odabiremo tehničko rješenje koje je cjenovno najpovoljnije.
+          Za jednostavnije projekte koristimo kontrolere tipa Siemens LOGO ili Mitsubishi ALPHA, a za zahtjevnije, PLC-ove tvrtke
+          <a href="https://www.unitronicsplc.com/" target="_blank" rel="noopener noreferrer">Unitronics</a>. Do sada imamo realizirano
+          preko 250 različitih projekata, od potpuno novih stojeva do restauracije starih. Najveći dio odnosi se na suradnju s tvrtkom
+          <a href="https://lima.hr/" target="_blank" rel="noopener noreferrer">Lima</a> iz Kamanja za koja se bavi proizvodnjom strojeva
+          za izradu žljebova i pripadajuće opreme. Za njih  smo razvili niz elektroničkih upravljanja temeljenih na već spomenutim rješenjima.
+          Osim potpuno novih strojeva restaurirali smo veći broj starih, dotrajalih upravljanja i tako, uz minimalna ulaganja, omogućili
+          daljnje korištenje ponekad već otpisanih mašina ili uređaja. Najčešće se radilo o ekscentar ili hidrauličkim prešama, savijačicama,
+          glodalicama i sličnim mašinama. Posebno smo ponosni na izradu upravljanja za vakuumsko formiranje ("Geiss") gdje smo preradili
+          četiri mašine u vlasništvu velikog proizvođača kupaonske opreme, tvrtke <a href="https://www.aquaestil.hr/hr/"  target="_blank" rel="noopener noreferrer">Aquaestil</a>.
+          Pored spomenutog  bavimo se i izradom rješenja za kompenzaciju jalove energije i LED rasvjetom o čemu više u posebnim poglavljima.
+          Ako ste u ovom predstavljanju našli rješenje za Vaš problem, javite nam se, rado ćemo se odazvati.
+      </p>
+      <a href={`https://www.youtube.com/watch?v=${video}`} class="button white" data-video={video}>Pogledajte video</a>
+    </div>
+    <div class="slider" data-slider>
+      <div class="slides">
+        {[slika1, slika2].map((src, i) => (
+          <Picture src={src} alt="" formats={['avif', 'webp']} class:list={['slide', { active: i === 0 }]} />
+        ))}
+      </div>
+      <div class="slider-nav">
+        <button type="button" data-step="-1" aria-label="Prethodna slika">←</button>
+        <button type="button" data-step="1" aria-label="Sljedeća slika">→</button>
+      </div>
+    </div>
+  </div>
+  <dialog class="video" aria-label="Video">
+    <button type="button" class="video-close" aria-label="Zatvori">×</button>
+    <div class="video-frame"></div>
+  </dialog>
+</section>

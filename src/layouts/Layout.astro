@@ -1,0 +1,61 @@
+---
+import '@fontsource/poppins/latin-400.css';
+import '@fontsource/poppins/latin-600.css';
+import '@fontsource/poppins/latin-ext-400.css';
+import '@fontsource/poppins/latin-ext-600.css';
+import latin400 from '@fontsource/poppins/files/poppins-latin-400-normal.woff2?url';
+import '../styles/global.css';
+
+const title = 'MEL d.o.o.';
+const description = 'obrt: vatrodojava, kompenzacija jalove energije, industrijska elektronika';
+const url = new URL('/', Astro.site).href;
+const logo = new URL('/images/mel.png', Astro.site).href;
+
+const business = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: title,
+  url,
+  logo,
+  image: logo,
+  telephone: '+385989610423',
+  foundingDate: '2005',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Bubnjarci 59d',
+    postalCode: '47282',
+    addressLocality: 'Kamanje',
+    addressCountry: 'HR',
+  },
+};
+---
+
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="author" content="Marin Dolinar" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#0f759f" />
+    <link rel="canonical" href={url} />
+    <link rel="icon" type="image/png" href="/images/mel.png" />
+    <link rel="apple-touch-icon" href="/images/mel.png" />
+    <link rel="preload" href={latin400} as="font" type="font/woff2" crossorigin />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="hr_HR" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={logo} />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(business)} />
+  </head>
+  <body>
+    <slot />
+    <script>
+      import '../scripts/main.ts';
+    </script>
+  </body>
+</html>

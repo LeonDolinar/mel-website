@@ -1,0 +1,37 @@
+---
+import { Picture } from 'astro:assets';
+import projekti from '../data/projekti.json';
+import { findImage } from '../data/images';
+
+// Photos that are not in src/assets yet are skipped instead of showing as broken images.
+const items = projekti.map((p) => ({
+  ...p,
+  photos: p.photos.map(findImage).filter((src) => src !== undefined),
+}));
+---
+
+<section class="projects section blue" id="projekti">
+  <div class="container" data-tabs>
+    {items.map((p, i) => (
+      <div class="tab-panel project" id={`projekt-${i}`} data-panel>
+        <div>
+          <h2>{p.title}</h2>
+          <p>{p.text}</p>
+          <a href="#kontakt" class="button">Kontaktirajte nas</a>
+        </div>
+        {p.photos.length > 0 && (
+          <div class="project-photos">
+            {p.photos.map((src) => <Picture src={src} alt={p.title} formats={['avif', 'webp']} widths={[320, 640]} sizes="(min-width: 992px) 280px, 45vw" />)}
+          </div>
+        )}
+      </div>
+    ))}
+    <div class="project-tabs" data-tablist aria-label="Projekti">
+      {items.map((p, i) => (
+        <button type="button" data-tab={`projekt-${i}`}>
+          <strong>{p.label}</strong> {p.summary}
+        </button>
+      ))}
+    </div>
+  </div>
+</section>

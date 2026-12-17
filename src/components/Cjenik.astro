@@ -1,0 +1,62 @@
+---
+import { Picture } from 'astro:assets';
+import Background from './Background.astro';
+import background from '../assets/background-2.jpg';
+import cjenik from '../data/cjenik.json';
+import { findImage } from '../data/images';
+
+type Cell = string | { text: string; colspan: number };
+const cell = (c: Cell) => (typeof c === 'string' ? { text: c, colspan: undefined } : c);
+const oneLine = (s: string) => s.replaceAll('\n', ' ');
+---
+
+<section class="prices section on-photo" id="cjenik">
+  <Background src={background} />
+  <div class="container" data-tabs>
+    <div class="section-title">
+      <h2>Cjenik</h2>
+      <p><strong>Izražene cijene su bez uračunatog PDV-a</strong></p>
+    </div>
+    <div class="price-controls">
+      <input type="search" class="price-search" placeholder="Kod / Tip" aria-label="Traži po kodu ili tipu" />
+      <div class="price-tabs" data-tablist aria-label="Cjenik">
+        {cjenik.map((c, i) => <button type="button" data-tab={`cjenik-${i}`}>{c.title}</button>)}
+      </div>
+    </div>
+    {cjenik.map((c, i) => (
+      <div class="tab-panel" id={`cjenik-${i}`} data-panel>
+        <h3>{c.title}</h3>
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <td></td>
+              {c.columns.map((name) => <th role="columnheader" scope="col">{name}</th>)}
+            </tr>
+          </thead>
+          {c.groups.map((g) => (
+            <tbody role="rowgroup">
+              {(g.rows as Cell[][]).map((row, r) => (
+                <tr role="row" data-search={row.slice(0, 2).map((x) => oneLine(cell(x).text)).join(' ').toLowerCase()}>
+                  {r === 0 && (
+                    <td class="price-image" rowspan={g.rows.length}>
+                      <Picture src={findImage(g.image)!} alt="" width={Math.min(g.width, findImage(g.image)!.width)} formats={['avif', 'webp']} />
+                    </td>
+                  )}
+                  {row.map(cell).map(({ text, colspan }, k) => {
+                    const last = k === row.length - 1;
+                    const label = colspan ? undefined : oneLine(last ? c.columns.at(-1)! : c.columns[k]);
+                    return <td role="cell" colspan={colspan} data-label={label} class:list={{ empty: !text }}>{text}</td>;
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+      </div>
+    ))}
+    <p class="price-empty" role="status"></p>
+    <div class="center">
+      <a href="/data/cjenik.pdf" class="button white" target="_blank" rel="noopener noreferrer">Preuzmi Cjenik</a>
+    </div>
+  </div>
+</section>
