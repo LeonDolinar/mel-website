@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Menu from '../components/Menu.astro';
+import ONama from '../components/ONama.astro';
+import Proizvodi from '../components/Proizvodi.astro';
+import Projekti from '../components/Projekti.astro';
+import Cjenik from '../components/Cjenik.astro';
+import Kontakt from '../components/Kontakt.astro';
+---
+
+<Layout>
+  <Menu />
+  <main>
+    <ONama />
+    <Proizvodi />
+    <Projekti />
+    <Cjenik />
+  </main>
+  <Kontakt />
+  <a class="to-top" href="#home-page" aria-label="Na vrh">↑</a>
+</Layout>

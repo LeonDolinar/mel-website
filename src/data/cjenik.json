@@ -1,0 +1,187 @@
+[
+  {
+    "title": "CIRCUTOR REGULATORI FAKTORA SNAGE",
+    "columns": ["Kod", "Tip", "Opis", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-circutor-1.png",
+        "width": 200,
+        "rows": [
+          ["R13851", "computer\nSmart III 6\nCIRCUTOR", "Napajanje: 110 - 520V, 6 stupnjeva, alarm\nRS485 komunikacija, 4 kvadrantni\nDimenzije: 144 x 144 mm", "208,00 €"],
+          ["R13862", "computer\nSmart III 12\nCIRCUTOR", "Napajanje: 110 - 520V, 12 stupnjeva, alarm\nRS485 komunikacija, 4 kvadrantni\nDimenzije: 144 x 144 mm", "299,00 €"],
+          ["R13864", "computer\nSmart III 14\nCIRCUTOR", "Napajanje: 110 - 520V, 14 stupnjeva, alarm\nRS485 komunikacija, 4 kvadrantni\nDimenzije: 144 x 144 mm", "315,00 €"]
+        ]
+      },
+      {
+        "image": "cjenik-circutor-2.png",
+        "width": 200,
+        "rows": [
+          ["R10871", "computer\nMax 6\nCIRCUTOR", "Napajanje: 400V, 6 stupnjeva, alarm\n4 kvadrantni\nDimenzije: 144 x 144 mm", "145,00 €"],
+          ["R10871", "computer\nMax 12\nCIRCUTOR", "Napajanje: 400V, 12 stupnjeva, alarm\n4 kvadrantni\nDimenzije: 144 x 144 mm", "198,00 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "BMR REGULATORI FAKTORA SNAGE",
+    "columns": ["Kod", "Tip", "Opis", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-bmr-1.png",
+        "width": 200,
+        "rows": [
+          ["FCR07", "FCR 07 BMR", "Napajanje: 400V\n8 stupnjeva\n1 alarm ili dodatni stupanj\nDimenzije: 96 x 96 mm", "190,00 €"]
+        ]
+      },
+      {
+        "image": "cjenik-bmr-2.png",
+        "width": 200,
+        "rows": [
+          ["FCR06", "FCR 06 BMR", "Napajanje: 400V\nStupnjevi: 6\nDimenzije: 144 x 144 mm", "255,00 €"],
+          ["FCR12", "FCR 12 BMR", "Napajanje: 400V\nStupnjevi: 12\nDimenzije: 144 x 144 mm", "277,00 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KONDENZATORI 440 I 400 V HEAVY DUTY",
+    "columns": ["Kod", "Tip", "(mm)", "kVAr kod\n440V", "kVAr kod\n400V", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-kondenzator-1.png",
+        "width": 300,
+        "rows": [
+          ["R2H541", "CLZ-FPT-44/1,25-HD", "63,5 x 98", "1,25", "1", "23,48 €"],
+          ["R2H542", "CLZ-FPT-44/2,5-HD", "63,5 x 127", "2,5", "2", "28,96 €"],
+          ["R2H543", "CLZ-FPT-44/3-HD", "63,5 x 127", "3", "2,5", "31,35 €"],
+          ["R2H544", "CLZ-FPT-44/3,75-HD", "63,5 x 127", "3,75", "3", "33,14 €"],
+          ["R2H546", "CLZ-FPT-44/5-HD", "65 x 175", "5", "4", "35,47 €"],
+          ["R2H547", "CLZ-FPT-44/6,25-HD", "75 x 175", "6,25", "5", "37,33 €"],
+          ["R2H848", "CLZ-FPT-44/7,5-HD", "85 x 175", "7,25", "6,25", "38,79 €"],
+          ["R2H54B", "CLZ-FPT-44/12,5-HD", "85 x 245", "10", "8", "39,61 €"],
+          ["R2H54D", "CLZ-FPT-44/12,5-HD", "85 x 245", "12,5", "10", "40,29 €"],
+          ["R2H54E", "CLZ-FPT-44/15-HD", "85 x 245", "15", "12,5", "44,34 €"],
+          ["R2H54G", "CLZ-FPT-44/18,2-HD", "110 x 245", "18,2", "15", "51,09 €"],
+          ["R2H54J", "CLZ-FPT-44/20-HD", "110 x 245", "20", "16", "56,14 €"],
+          ["R2H54L", "CLZ-FPT-44/25-HD", "116 x 245", "25", "20", "64,22 €"],
+          ["R2H54M", "CLZ-FPT-44/28-HD", "116 x 245", "28", "23", "72,36 €"],
+          ["R2H54N", "CLZ-FPT-44/30-HD", "116 x 245", "30", "25", "77,80 €"],
+          ["R2H54R", "CLZ-FPT-44/40-HD", "136 x 261", "40", "32", "102,57 €"],
+          ["R2H54S", "CLZ-FPT-44/50-HD", "136 x 365", "50", "40", "127,93 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KONDENZATORI 460 V HEAVY DUTY",
+    "columns": ["Kod", "Tip", "(mm)", "kVAr kod\n460V", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-kondenzator-2.png",
+        "width": 200,
+        "rows": [
+          ["R2H857", "CLZ-FP46/6,25-HD", "85 x 175", "6,25", "36,47 €"],
+          ["R2H55D", "CLZ-FP46/12,5-HD", "85 x 245", "12,25", "48,66 €"],
+          ["R2H55E", "CLZ-FP46/15N-HD", "85 x 245", "15", "52,66 €"],
+          ["R2H55H", "CLZ-FP46/19-HD", "116 x 245", "19", "60,51 €"],
+          ["R2H55L", "CLZ-FP46/25-HD", "116 x 245", "25", "74,27 €"],
+          ["R2H55N", "CLZ-FP46/30-HD", "116 x 245", "30", "97,97 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KONDENZATORI 480 V HEAVY DUTY",
+    "columns": ["Kod", "Tip", "(mm)", "kVAr kod\n480V", "kVAr kod\n460V", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-kondenzator-3.png",
+        "width": 240,
+        "rows": [
+          ["R2H862", "CLZ-FP48/2,5-HD", "85 x 175", "2,25", "2,3", "35,62 €"],
+          ["R2H866", "CLZ-FP48/5-HD", "85 x 175", "5", "4,6", "42,61 €"],
+          ["R2H868", "CLZ-FP48/7,5-HD", "85 x 175", "7,5", "6,9", "44,82 €"],
+          ["R2H86B", "CLZ-FP48/10-HD", "85 x 245", "10", "9,2", "47,35 €"],
+          ["R2H56D", "CLZ-FP48/12,5-HD", "85 x 245", "12,5", "11,5", "59,60 €"],
+          ["R2H56E", "CLZ-FP48/15-HD", "85 x 245", "15", "13,8", "64,48 €"],
+          ["R2H56J", "CLZ-FP48/20-HD", "100 x 245", "20", "18,4", "74,04 €"],
+          ["R2H56L", "CLZ-FP48/25-HD", "116 x 245", "25", "23", "102,06 €"],
+          ["R2H56N", "CLZ-FP48/30-HD", "116 x 245", "30", "27,6", "124,74 €"],
+          ["R2H56R", "CLZ-FP48/40-HD", "136 x 261", "40", "36,75", "164,35 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KONDENZATORI 500 I 525 V HEAVY DUTY",
+    "columns": ["Kod", "Tip", "(mm)", "kVAr kod\n500V", "kVAr kod\n525V", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-kondenzator-4.png",
+        "width": 280,
+        "rows": [
+          ["R2H872", "CLZ-FP52/2,5-HD", "85 x 175", "2,3", "2,5", "34,01 €"],
+          ["R2H873", "CLZ-FP52/3-HD", "85 x 175", "2,7", "3", "37,11 €"],
+          ["R2H875", "CLZ-FP52/4-HD", "85 x 175", "3,6", "4", "39,85 €"],
+          ["R2H876", "CLZ-FP52/5-HD", "85 x 175", "4,5", "5", "42,35 €"],
+          ["R2H877", "CLZ-FP52/6,25-HD", "85 x 175", "5,7", "6,25", "43,15 €"],
+          ["R2H878", "CLZ-FP52/7,5-HD", "85 x 175", "6,8", "7,5", "44,53 €"],
+          ["R2H579", "CLZ-FP52/8-HD", "85 x 175", "7,25", "8", "45,13 €"],
+          ["R2H57B", "CLZ-FP52/10-HD", "85 x 245", "9,1", "10", "47,75 €"],
+          ["R2H57D", "CLZ-FP52/12,5-HD", "85 x 245", "11,3", "12,5", "60,98 €"],
+          ["R2H57E", "CLZ-FP52/15-HD", "85 x 245", "13,6", "15", "64,69 €"],
+          ["R2H57J", "CLZ-FP52/20-HD", "100 x 245", "18,15", "20", "75,74 €"],
+          ["R2H57L", "CLZ-FP52/25-HD", "116 x 245", "22,7", "25", "104,44 €"],
+          ["R2H57N", "CLZ-FP52/30-HD", "116 x 245", "27,2", "30", "125,13 €"],
+          ["R2H57P", "CLZ-FP52/37,5-HD", "116 x 245", "", "37,5", "156,00 €"],
+          ["R2H57R", "CLZ-FP52/40-HD", "136 x 261", "36,3", "40", "168,17 €"],
+          ["R2H57S", "CLZ-FP52/50-HD", "136 x 355", "45,4", "50", "228,37 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KONDENZATORI 690 V HEAVY DUTY",
+    "columns": ["Kod", "Tip", "(mm)", "kVAr kod\n660V", "kVAr kod\n690V", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-kondenzator-5.png",
+        "width": 180,
+        "rows": [
+          ["R2H892", "CLZ-FP69/2,5-HD", "85 x 175", "2,3", "2,5", "43,82 €"],
+          ["R2H896", "CLZ-FP69/5-HD", "85 x 175", "4,6", "5", "46,09 €"],
+          ["R2H598", "CLZ-FP69/7,5-HD", "85 x 175", "6,9", "7,5", "50,11 €"],
+          ["R2H59B", "CLZ-FP69/10-HD", "85 x 245", "9,15", "10", "52,55 €"],
+          ["R2H59D", "CLZ-FP69/12,5-HD", "85 x 245", "11,4", "12,5", "57,91 €"],
+          ["R2H59E", "CLZ-FP69/15-HD", "85 x 245", "13,7", "15", "65,84 €"],
+          ["R2H59J", "CLZ-FP69/20-HD", "100 x 245", "18,3", "20", "82,20 €"],
+          ["R2H59L", "CLZ-FP69/25-HD", "116 x 245", "22,9", "25", "97,16 €"],
+          ["R2H59N", "CLZ-FP69/30-HD", "116 x 245", "27,5", "30", "128,75 €"],
+          ["R2H59R", "CLZ-FP69/40-HD", "136 x 355", "36,6", "40", "170,85 €"],
+          ["R2H59S", "CLZ-FP69/50-HD", "136 x 355", "45,75", "50", "247,10 €"]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "KONTAKTORI",
+    "columns": ["Kod", "Tip", "C (kVAr)\n400 - 480V", "C (kVAr)\n500 - 550V", "Pomoćni\nkontakti", "Cijena"],
+    "groups": [
+      {
+        "image": "cjenik-kontaktor-1.png",
+        "width": 303,
+        "rows": [
+          ["R281A5", "CMC 7.5B", "7,5", "9", "", "25,00 €"],
+          ["R281A6", "CMC 12B", "12,5", "15", "", "29,00 €"],
+          ["R281A4", "CMC 20B", "20,0", "24", "1xNC+1xNO", "35,00 €"],
+          ["R281A8", "CMC 32B", "25,0", "30", "1xNC+1xNO", "44,00 €"],
+          ["R281A1", "CMC 40B", "30,0", "35", "1xNC+1xNO", "58,00 €"],
+          ["R281A9", "CMC 75B", "50,0", "60", "1xNC+1xNO", "97,00 €"],
+          ["R281A3", "CMC 85B", "60,0", "70", "1xNC+1xNO", "102,00 €"],
+          ["R281AD", "CMC 150B", "80,0", "100", "1xNC+1xNO", "210,00 €"],
+          ["91127A", "BP3-11", {"text": "Pomočni kontakt: 2xNC + 2xNO", "colspan": 3}, "4,00 €"]
+        ]
+      }
+    ]
+  }
+]

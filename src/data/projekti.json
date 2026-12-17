@@ -1,0 +1,6 @@
+[
+  { "title": "Jalova 1", "text": "Opis jalove 1 ...", "label": "Jalova 1", "summary": "Kratak opis 1", "photos": ["small1.jpg", "small1.jpg"] },
+  { "title": "Opis 2", "text": "Opis jalove 2 ...", "label": "Jalova 2", "summary": "Kratak opis 2", "photos": ["screen-3.jpg", "screen-4.jpg"] },
+  { "title": "Jalova 3", "text": "Opis jalove 3 ...", "label": "Jalova 3", "summary": "Kratak opis 3", "photos": ["screen-7.jpg", "screen-2.jpg"] },
+  { "title": "Jalova 4", "text": "Opis jalove 4 ...", "label": "Jalova 4", "summary": "Kratak opis 4", "photos": ["screen-3.jpg", "screen-4.jpg"] }
+]

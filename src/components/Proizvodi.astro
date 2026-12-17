@@ -1,0 +1,17 @@
+---
+import { Picture } from 'astro:assets';
+import proizvodi from '../data/proizvodi.json';
+import { findImage } from '../data/images';
+---
+
+<section class="products section" id="proizvodi">
+  <div class="container cards">
+    {proizvodi.map(({ image, title, text }) => (
+      <article class="card">
+        <Picture src={findImage(image)!} alt="" formats={['avif', 'webp']} />
+        <h3>{title}</h3>
+        <p>{text}</p>
+      </article>
+    ))}
+  </div>
+</section>

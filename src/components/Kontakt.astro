@@ -1,0 +1,49 @@
+---
+import { Image } from 'astro:assets';
+import location from '../assets/location-arrow.png';
+import phone from '../assets/phone-arrow.png';
+---
+
+<footer class="contact blue" id="kontakt">
+  <div class="container">
+    <div class="section-title">
+      <h2>Kontaktirajte nas</h2>
+      <p>Odgovore na Vaša pitanja i komentare možete očekivati u roku najkasnije 3 radna dana.</p>
+    </div>
+    <div class="contact-grid">
+      <address>
+        <div class="contact-item">
+          <Image src={location} alt="" width={60} />
+          <p><strong>Adresa: </strong>Bubnjarci 59d <br />47282 Kamanje <br />Hrvatska</p>
+        </div>
+        <div class="contact-item">
+          <Image src={phone} alt="" width={60} />
+          <p><strong>Telefon: </strong><a href="tel:+385989610423">+385 98 96 10 423</a></p>
+        </div>
+      </address>
+      <form action="/process.php" method="post" id="contact-form">
+        <div class="field">
+          <input type="text" name="name" placeholder="Ime i prezime" aria-label="Ime i prezime" autocomplete="name" maxlength="200" required />
+        </div>
+        <div class="field">
+          <input type="email" name="email" placeholder="E-mail adresa" aria-label="E-mail adresa" autocomplete="email" maxlength="254" required />
+        </div>
+        <div class="field">
+          <input type="tel" name="phone" placeholder="Telefon" aria-label="Telefon" autocomplete="tel" maxlength="50" />
+        </div>
+        <div class="field">
+          <textarea name="message" rows="5" placeholder="Poruka" aria-label="Poruka" maxlength="5000" required></textarea>
+        </div>
+        {/* Honeypot: hidden from people, filled in by spam bots */}
+        <div class="trap" aria-hidden="true">
+          <input type="text" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+        <p class="form-status" role="status"></p>
+        <button type="submit" class="button">Pošalji</button>
+      </form>
+    </div>
+  </div>
+  <div class="copyright">
+    <p>&copy; <span data-year>{new Date().getFullYear()}</span> MEL d.o.o. Sva prava pridržana. Izvedba <a href="https://github.com/LeonDolinar/" target="_blank" rel="noopener noreferrer">Leon Dolinar</a>.</p>
+  </div>
+</footer>
